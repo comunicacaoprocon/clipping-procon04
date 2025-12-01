@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CLIPPING PROCON/SC - Semana 4 (17/11 a 29/11)</title>
+    <style>
+        /* Cores e estilos baseados nos anexos (CABEÇALHO.png, RODAPÉ.png) */
+        :root {
+            --verde-petroleo: #003C2D; /* Fundo e texto principal escuro */
+            --verde-medio: #289C4F;    /* Cor de fundo para as caixas de link */
+            --verde-limao: #85B128;    /* Destaque / Acento */
+            --fundo: #F3F4F3;          /* Fundo da página */
+            --texto-cinza: #666;       /* Cor usada para o texto introdutório */
+            --texto: #003C2D;          /* Cor padrão do texto */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            margin: 0;
+            padding: 0;
+            line-height: 1.4;
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* --- Cabeçalho --- */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .main-header-block {
+            background: var(--verde-petroleo);
+            padding: 40px 20px;
+            margin-bottom: 20px;
+        }
+
+        .header-logo-text {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: white;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .header-clipping-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--verde-limao);
+            margin-bottom: 15px;
+        }
+
+        .header-subtitle {
+            font-size: 1rem;
+            font-weight: normal;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* --- Texto Introdutório --- */
+        .introduction-text {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            text-align: center;
+            margin: 0 20px 30px 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+        }
+
+        .introduction-text p {
+            color: var(--texto-cinza);
+            margin: 0 0 10px 0;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+        
+        .introduction-text .lead {
+            color: var(--texto-cinza);
+            font-weight: bold;
+            margin-top: 15px;
+            text-align: center;
+            font-size: 1.05rem;
+        }
+
+        /* --- Seção de Notícias --- */
+        #semana4 {
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--verde-petroleo);
+            margin: 10px 0 15px 0;
+            border-bottom: 3px solid var(--verde-limao);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .date {
+            color: var(--verde-petroleo);
+            margin: 15px 0 8px 0;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.2);
+            padding-bottom: 4px;
+        }
+
+        .box {
+            display: block;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            text-decoration: none;
+            background: var(--verde-medio);
+            color: white;
+            transition: transform .15s ease, background .15s ease;
+        }
+
+        .box .channel {
+            font-weight: 700;
+        }
+
+        .box .title {
+            margin-top: 6px;
+            margin-bottom: 6px;
+        }
+
+        .box:hover {
+            transform: translateY(-3px);
+            background: var(--verde-petroleo);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- Rodapé --- */
+        footer {
+            margin-top: 40px;
+            background: var(--verde-petroleo);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-logo-text {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--verde-limao);
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .footer-tagline {
+            font-size: 1.2rem;
+            font-weight: 300;
+            color: white;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 720px) {
+            .introduction-text {
+                margin: 0 8px 20px 8px;
+            }
+            #semana4 {
+                padding: 0 8px;
+            }
+            .header-logo-text {
+                font-size: 2.5rem;
+            }
+            .footer-logo-text {
+                font-size: 2.2rem;
+            }
+            .footer-tagline {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="main-header-block">
+                <div class="header-logo-text">PROCON/SC</div>
+                <div class="header-clipping-title">CLIPPING SEMANAL #04</div>
+                <div class="header-subtitle">LISTA DE LINKS</div>
+            </div>
+            
+            <div class="introduction-text">
+                <p>
+                    Este clipping semanal destaca as principais ações e repercussões midiáticas do PROCON/SC em Santa Catarina, incluindo pautas sobre modernização da estrutura, campanhas de recuperação de crédito, mutirões de renegociação de dívidas e orientações para compras na Black Friday.
+                </p>
+                <p class="lead">Período: 17 a 29 de Novembro de 2025</p>
+            </div>
+        </header>
+
+        <div id="semana4" style="padding:10px 6px">
+            <div class="date">17/11/2025</div>
+            <a class="box" href="https://www.oab-sc.org.br/noticias/abertura-do-simposio-oabsc-marca-inicio-das-discussoes-sobre-os-35-anos-codigo-defesa-consumidor/24296" rel="noopener noreferrer">
+                <div class="channel">OAB/SC</div>
+                <div class="title">Abertura do Simpósio da OAB/SC marca início das discussões sobre os 35 anos do Código de Defesa do Consumidor</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.oab-sc.org.br/noticias/abertura-do-simposio-oabsc-marca-inicio-das-discussoes-sobre-os-35-anos-codigo-defesa-consumidor/24296</div>
+            </a>
+            <a class="box" href="https://ndmais.com.br/economia/financas-pessoais/inadimplencia-em-sc-uma-em-cada-tres-familias-atrasa-contas/" rel="noopener noreferrer">
+                <div class="channel">ND Mais</div>
+                <div class="title">Inadimplência e dívidas: Santa Catarina terá mutirão de renegociação</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://ndmais.com.br/economia/financas-pessoais/inadimplencia-em-sc-uma-em-cada-tres-familias-atrasa-contas/</div>
+            </a>
+
+            <div class="date">18/11/2025</div>
+            <a class="box" href="https://www.mpsc.mp.br/web/guest/w/noticias/frbl-destinara-821-mil-para-compra-de-novos-equipamentos-do-procon-estadual" rel="noopener noreferrer">
+                <div class="channel">MPSC</div>
+                <div class="title">FRBL destinará R$ 821 mil para compra de novos equipamentos do Procon estadual</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.mpsc.mp.br/web/guest/w/noticias/frbl-destinara-821-mil-para-compra-de-novos-equipamentos-do-procon-estadual</div>
+            </a>
+            <a class="box" href="https://estado.sc.gov.br/noticias/fundo-do-mpsc-vai-destinar-r-821-mil-a-compra-de-novos-equipamentos-do-procon-sc/" rel="noopener noreferrer">
+                <div class="channel">Estado de SC</div>
+                <div class="title">Fundo do MPSC vai destinar R$ 821 mil à compra de novos equipamentos do PROCON/SC</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://estado.sc.gov.br/noticias/fundo-do-mpsc-vai-destinar-r-821-mil-a-compra-de-novos-equipamentos-do-procon-sc/</div>
+            </a>
+            <a class="box" href="https://www.portaleducadora.com/noticia/fiscal-do-procon-de-taio-participa-de-capacitacao-estadual/" rel="noopener noreferrer">
+                <div class="channel">Portal Educadora</div>
+                <div class="title">Fiscal do Procon de Taió participa de capacitação estadual</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.portaleducadora.com/noticia/fiscal-do-procon-de-taio-participa-de-capacitacao-estadual/</div>
+            </a>
+
+            <div class="date">19/11/2025</div>
+            <a class="box" href="https://www.correiodamanha.com.br/nacional/sul/2025/11/amp/234493-novos-equipamentos-do-procon.html" rel="noopener noreferrer">
+                <div class="channel">Correio da Manhã</div>
+                <div class="title">Novos equipamentos do PROCON</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.correiodamanha.com.br/nacional/sul/2025/11/amp/234493-novos-equipamentos-do-procon.html</div>
+            </a>
+            <a class="box" href="https://www.agorafloripa.com.br/florianopolis-modernizacao-do-procon-no-centro-vai-reforcar-atendimento-ao-consumidor/" rel="noopener noreferrer">
+                <div class="channel">Agora Florianópolis</div>
+                <div class="title">Florianópolis: Modernização do PROCON no Centro vai reforçar atendimento ao consumidor</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.agorafloripa.com.br/florianopolis-modernizacao-do-procon-no-centro-vai-reforcar-atendimento-ao-consumidor/</div>
+            </a>
+
+            <div class="date">20/11/2025</div>
+            <a class="box" href="https://engeplus.com.br/noticia/santa-catarina/223867/pelo-estado-2011-operacao-mensageiro-fez-mais-tres-prefeitos-reus" rel="noopener noreferrer">
+                <div class="channel">Engeplus</div>
+                <div class="title">Recuperação de crédito</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://engeplus.com.br/noticia/santa-catarina/223867/pelo-estado-2011-operacao-mensageiro-fez-mais-tres-prefeitos-reus</div>
+            </a>
+
+            <div class="date">26/11/2025</div>
+            <a class="box" href="https://www.tvbv.com.br/procon-publica-guia-para-consumidores-que-desejam-comprar-na-black-friday/" rel="noopener noreferrer">
+                <div class="channel">TVBV</div>
+                <div class="title">Procon publica guia para consumidores que desejam comprar na Black Friday</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.tvbv.com.br/procon-publica-guia-para-consumidores-que-desejam-comprar-na-black-friday/</div>
+            </a>
+
+            <div class="date">27/11/2025</div>
+            <a class="box" href="https://www.nsctotal.com.br/noticias/golpes-cuidados-e-fraudes-confira-dicas-para-comprar-com-seguranca-na-black-friday" rel="noopener noreferrer">
+                <div class="channel">NSC Total</div>
+                <div class="title">Golpes, cuidados e fraudes: confira dicas para comprar com segurança na Black Friday</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.nsctotal.com.br/noticias/golpes-cuidados-e-fraudes-confira-dicas-para-comprar-com-seguranca-na-black-friday</div>
+            </a>
+            <a class="box" href="https://araguaiabrusque.com.br/golpes-fraudes-e-falsos-descontos-veja-como-comprar-com-seguranca-na-black-friday/" rel="noopener noreferrer">
+                <div class="channel">Araguaia Brusque</div>
+                <div class="title">Golpes, fraudes e falsos descontos: veja como comprar com segurança na Black Friday</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://araguaiabrusque.com.br/golpes-fraudes-e-falsos-descontos-veja-como-comprar-com-seguranca-na-black-friday/</div>
+            </a>
+            <a class="box" href="https://culturacamposnovos.com.br/noticia/2473/CDL-lanca-Campanha-de-Recuperacao-de-Credito" rel="noopener noreferrer">
+                <div class="channel">Cultura Campos Novos</div>
+                <div class="title">CDL lança Campanha de Recuperação de Crédito</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://culturacamposnovos.com.br/noticia/2473/CDL-lanca-Campanha-de-Recuperacao-de-Credito</div>
+            </a>
+            <a class="box" href="https://novalenoticias.com.br/campanha-de-recuperacao-de-credito-comeca-na-proxima-semana-em-santa-catarina/" rel="noopener noreferrer">
+                <div class="channel">Nova Léa Notícias</div>
+                <div class="title">Campanha de Recuperação de Crédito começa na próxima semana em Santa Catarina</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://novalenoticias.com.br/campanha-de-recuperacao-de-credito-comeca-na-proxima-semana-em-santa-catarina/</div>
+            </a>
+
+            <div class="date">28/11/2025</div>
+            <a class="box" href="https://ndmais.com.br/justica/direitos-do-consumidor-em-compras-black-friday-pela-internet/" rel="noopener noreferrer">
+                <div class="channel">ND Mais</div>
+                <div class="title">Comprou online na Black Friday e se arrependeu? Veja se é possível desistir e pedir o reembolso</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://ndmais.com.br/justica/direitos-do-consumidor-em-compras-black-friday-pela-internet/</div>
+            </a>
+            <a class="box" href="https://www.acaert.com.br/noticia/60030/sc-promove-mutirao-para-limpar-dividas-entre-1o-e-5-de-dezembro" rel="noopener noreferrer">
+                <div class="channel">ACAERT</div>
+                <div class="title">SC promove mutirão para limpar dívidas entre 1º e 5 de dezembro</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.acaert.com.br/noticia/60030/sc-promove-mutirao-para-limpar-dividas-entre-1o-e-5-de-dezembro</div>
+            </a>
+            <a class="box" href="https://radioculturaxaxim.com.br/guia-black-friday-veja-todas-as-dicas-para-comprar-com-seguranca/" rel="noopener noreferrer">
+                <div class="channel">Rádio Cultura Xaxim</div>
+                <div class="title">Guia Black Friday: veja todas as dicas para comprar com segurança</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://radioculturaxaxim.com.br/guia-black-friday-veja-todas-as-dicas-para-comprar-com-seguranca/</div>
+            </a>
+            <a class="box" href="https://agenciaal.alesc.sc.gov.br/index.php/radioal/noticia_single_radioal/ccj-da-alesc-aprova-ampliacaeo-do-bloqueio-de-telemarketing-em-sc" rel="noopener noreferrer">
+                <div class="channel">Agência Alesc</div>
+                <div class="title">Comissão da Alesc aprova ampliação do bloqueio de telemarketing em SC</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://agenciaal.alesc.sc.gov.br/index.php/radioal/noticia_single_radioal/ccj-da-alesc-aprova-ampliacaeo-do-bloqueio-de-telemarketing-em-sc</div>
+            </a>
+            <a class="box" href="https://sctd.com.br/politica/projeto-amplia-bloqueio-de-telemarketing-e-inclui-robos-e-bots-em-sc/" rel="noopener noreferrer">
+                <div class="channel">SCTD</div>
+                <div class="title">Projeto amplia bloqueio de telemarketing e inclui robôs e bots em SC</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://sctd.com.br/politica/projeto-amplia-bloqueio-de-telemarketing-e-inclui-robos-e-bots-em-sc/</div>
+            </a>
+            <a class="box" href="https://portalrbv.com.br/noticias/3a-campanha-estadual-de-recuperacao-de-credito-incentiva-quitacao-de-dividas-sz/" rel="noopener noreferrer">
+                <div class="channel">Portal RBV</div>
+                <div class="title">3ª Campanha Estadual de Recuperação de Crédito incentiva quitação de dívidas</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://portalrbv.com.br/noticias/3a-campanha-estadual-de-recuperacao-de-credito-incentiva-quitacao-de-dividas-sz/</div>
+            </a>
+            <a class="box" href="https://ederluiz.com.vc/noticia/black-friday-deve-movimentar-mais-de-r-5-bilhoes-confira-dicas-para-evitar-problemas" rel="noopener noreferrer">
+                <div class="channel">Eder Luiz</div>
+                <div class="title">Black Friday deve movimentar mais de R$ 5 bilhões; confira dicas para evitar problemas</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://ederluiz.com.vc/noticia/black-friday-deve-movimentar-mais-de-r-5-bilhoes-confira-dicas-para-evitar-problemas</div>
+            </a>
+
+            <div class="date">29/11/2025</div>
+            <a class="box" href="https://www.ligadonosul.com.br/economia/campanha-estadual-vai-ajudar-catarinenses-a-renegociar-dividas-entre-1o-e-5-de-dezembro/" rel="noopener noreferrer">
+                <div class="channel">Ligado no Sul</div>
+                <div class="title">Campanha estadual vai ajudar catarinenses a renegociar dívidas entre 1º e 5 de dezembro</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://www.ligadonosul.com.br/economia/campanha-estadual-vai-ajudar-catarinenses-a-renegociar-dividas-entre-1o-e-5-de-dezembro/</div>
+            </a>
+            <a class="box" href="https://sintonia.fm.br/noticias/saiba-como-negociar-dividas-entre-1-e-5-de-dezembro-para-comecar-2026-com-o-nome-limpo-48672.html" rel="noopener noreferrer">
+                <div class="channel">Sintonia FM</div>
+                <div class="title">Saiba como negociar dívidas entre 1 e 5 de dezembro para começar 2026 com o nome limpo</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://sintonia.fm.br/noticias/saiba-como-negociar-dividas-entre-1-e-5-de-dezembro-para-comecar-2026-com-o-nome-limpo-48672.html</div>
+            </a>
+            <a class="box" href="https://ndmais.com.br/economia/fraude-nos-setor-de-combustiveis-expoe-prejuizo-de-r-10-milhoes-em-sc/" rel="noopener noreferrer">
+                <div class="channel">ND Mais</div>
+                <div class="title">Fraudes nos setor de combustíveis expõem prejuízo de R$ 10 milhões em SC</div>
+                <div style="font-size:0.85rem;opacity:0.9">https://ndmais.com.br/economia/fraude-nos-setor-de-combustiveis-expoe-prejuizo-de-r-10-milhoes-em-sc/</div>
+            </a>
+        </div>
+        
+        <footer>
+            <div class="footer-logo-text">PROCON/SC</div>
+            <div class="footer-tagline">CONFIÁVEL, ATUANTE, INDISPENSÁVEL</div>
+        </footer>
+    </div>
+</body>
+</html>
